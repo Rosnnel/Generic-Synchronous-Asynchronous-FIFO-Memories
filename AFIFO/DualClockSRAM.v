@@ -11,7 +11,7 @@ module DualClockSRAM #(parameter Width = 8, Depth = 512)
 	input [Width-1:0]WRdata;
 	output reg[Width-1:0]RDdata;
 	
-	reg [Width-1:0]MEM[(0:Depth-1];
+	reg [Width-1:0]MEM[0:Depth-1];
 	
 	always@(posedge WRclk)
 	begin
