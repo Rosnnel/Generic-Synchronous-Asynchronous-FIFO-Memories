@@ -40,3 +40,8 @@ Next is shown the simulation waveform for the Asynchronous FIFO module, it is po
 
 <img width="1407" height="568" alt="image" src="https://github.com/user-attachments/assets/f5b17708-06b1-4f30-aab1-b34f966fe72b" />
 
+## Hardware licence
+
+Copyright © 2025 Rosnnel Moncada. This design is available under the [CERN Open Hardware Licence v2 — Strongly Reciprocal](LICENCE). The complete standard text matches the SPDX identifier in the HDL sources. Preserve the notices and follow the licence when distributing source or products.
+
+The [earlier licence text](https://github.com/Rosnnel/Generic-Synchronous-Asynchronous-FIFO-Memories/blob/188819e3b804d17e1b4c125a73e66de3d5b992db/LICENCE) remains in the project history. This clarification does not withdraw existing permissions. Separate terms on other projects do not change this repository’s licence.
